@@ -1,0 +1,1 @@
+print("Oops all your money is gone!")
